@@ -8,9 +8,9 @@ data_ato: "1980-09-22"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/548706/publicacao/34619549"
 coletado_em: "2027-01-01"
-artigos: 42
+trechos_jsonl: 43
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "b63d6be5967fcd54f7677a6961fdb681d52c6791cba905c6da8c8baa442c4401"
+sha256_conteudo: "244c5c5d630aa0a68bade962f6cf3121109b96c62195b46a5e42e34860240393"
 ---
 
 # Lei de Execução Fiscal

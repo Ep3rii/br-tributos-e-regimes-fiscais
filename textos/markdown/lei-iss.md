@@ -8,9 +8,9 @@ data_ato: "2003-07-31"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/572871/publicacao/34621012"
 coletado_em: "2027-01-01"
-artigos: 12
+trechos_jsonl: 18
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "dfa0009f85b56b3a7c87757bdd0b4081d697e68c8b9e345701e66f030afda6bd"
+sha256_conteudo: "046cce97dd3cde25d77fbff43a583efefe74f2f42863fe75b151db827afcf387"
 ---
 
 # Imposto sobre Serviços (ISS)

@@ -8,9 +8,9 @@ data_ato: "2002-12-30"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/552513/publicacao/34620839"
 coletado_em: "2027-01-01"
-artigos: 69
+trechos_jsonl: 73
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "113813b41f9ab881b98819cab5a7f315d41f20e5c5317b5b11284b1a198dc84a"
+sha256_conteudo: "e81b995922408579572b7304e3dead18383f9e8b9a42d4474ed97a64df57fc3b"
 ---
 
 # PIS/Pasep não cumulativo

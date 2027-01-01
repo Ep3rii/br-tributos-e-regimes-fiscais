@@ -8,9 +8,9 @@ data_ato: "1991-07-24"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/550088/publicacao/34619955"
 coletado_em: "2027-01-01"
-artigos: 116
+trechos_jsonl: 128
 redacoes_revogadas_omitidas: 2
-sha256_conteudo: "9219f5845b832dbd7c6466b8f74366e673d7453900193f0daef4b856e8d14f60"
+sha256_conteudo: "f86c64820257531664d47b8d55c2b8110062459afba041f34de02c3db8269099"
 ---
 
 # Lei de Custeio da Previdência Social

@@ -8,9 +8,9 @@ data_ato: "2025-01-16"
 versao_texto: "compilada"
 fonte: "https://normas.leg.br/api/public/normas?tipo_documento=maior-detalhe&urn=urn:lex:br:federal:lei.complementar:2025-01-16;214"
 coletado_em: "2027-01-01"
-artigos: 582
+trechos_jsonl: 592
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "cec6340cdcdf63ebfeb4e8e62d8d4ff2a67a6c4d8660ed391eebc3daaf0866ef"
+sha256_conteudo: "564fa71c98598d59ab1a59b41552df8675dd194df1768dc4b9ac1788c5e6ed7c"
 ---
 
 # IBS, CBS e Imposto Seletivo

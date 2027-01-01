@@ -8,9 +8,9 @@ data_ato: "1975-01-07"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/540729/publicacao/40566151"
 coletado_em: "2027-01-01"
-artigos: 16
+trechos_jsonl: 17
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "06553176ce1f12e0493cc9432a78616e752fc7716baee5fc574131de7b0d7fce"
+sha256_conteudo: "3e62a6f7a064c92a3d19bdece7710c226120dbf1671ffd2f8f53c3b4b1e44ecd"
 ---
 
 # Convênios de ICMS

@@ -8,9 +8,9 @@ data_ato: "1995-12-26"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551126/publicacao/34619642"
 coletado_em: "2027-01-01"
-artigos: 42
+trechos_jsonl: 45
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "0d43dee3353c8384c2ca2cc6f8694835cd478d19f87a3b1491c8ed6749ba5f5b"
+sha256_conteudo: "fdf0856da8813bb00c3a27721feddf977be5a27ddf0571c2de3f4eec8fdb2b65"
 ---
 
 # Ajuste anual do Imposto de Renda da Pessoa Física

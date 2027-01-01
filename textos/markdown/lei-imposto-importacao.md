@@ -8,9 +8,9 @@ data_ato: "1966-11-18"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/522716/publicacao/34620414"
 coletado_em: "2027-01-01"
-artigos: 156
+trechos_jsonl: 164
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "bbdd2af5fe28170562bc3dc7602cb5e6e280d21647380dccb3659105426e20cb"
+sha256_conteudo: "1b9c9e38627d61c7984fc1901f1a521ae1315175223ab1bad229e89c6ac4ab4a"
 ---
 
 # Imposto de Importação

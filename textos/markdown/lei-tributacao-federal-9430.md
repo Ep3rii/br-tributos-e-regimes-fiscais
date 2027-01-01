@@ -8,9 +8,9 @@ data_ato: "1996-12-27"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551306/publicacao/34619666"
 coletado_em: "2027-01-01"
-artigos: 103
+trechos_jsonl: 122
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "bcf9d6054cd3427500c9a381b122d14eade588e8fe60ac24a09644ba1e08c648"
+sha256_conteudo: "9fe3c44e91ad8bc2d25560ad4e6413cb248735544a173cf53bc87c2c46655755"
 ---
 
 # Legislação tributária federal e contribuições

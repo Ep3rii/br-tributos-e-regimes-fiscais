@@ -8,9 +8,9 @@ data_ato: "1996-12-19"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551269/publicacao/34619662"
 coletado_em: "2027-01-01"
-artigos: 25
+trechos_jsonl: 35
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "31c1029ba2a092468d4b22a18bfe3a021d4dd890d7a503a630fb7312b3140927"
+sha256_conteudo: "9ec3b92df1409ca0a23a773ef0f0d79da809049a1a8c20c7018616443139e220"
 ---
 
 # Imposto sobre a Propriedade Territorial Rural

@@ -8,9 +8,9 @@ data_ato: "1998-11-27"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551594/publicacao/34619738"
 coletado_em: "2027-01-01"
-artigos: 20
+trechos_jsonl: 25
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "23357d8a9b28cfb7ec0ac0df7aca039a9be35c25406261304d46283e7889fc89"
+sha256_conteudo: "e9d90f77767fbe992122eff9da48aa754e19e5d77b1e5da18a3c8dccca45ba83"
 ---
 
 # PIS/Pasep e Cofins sobre o faturamento

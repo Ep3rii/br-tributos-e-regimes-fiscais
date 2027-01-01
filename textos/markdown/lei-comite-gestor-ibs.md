@@ -8,9 +8,9 @@ data_ato: "2026-01-13"
 versao_texto: "compilada"
 fonte: "https://normas.leg.br/api/public/normas?tipo_documento=maior-detalhe&urn=urn:lex:br:federal:lei.complementar:2026-01-13;227"
 coletado_em: "2027-01-01"
-artigos: 182
+trechos_jsonl: 211
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "8cab9ae33f7e910bb63099617dfb86fea0886e08dba9f3ed62c6b81c8e5f2543"
+sha256_conteudo: "337d7217a583fc5e861fa39a7cbb0f4f12d3251ffc4c9194c558068ef8c81936"
 ---
 
 # Comitê Gestor do IBS e normas gerais do ITCMD

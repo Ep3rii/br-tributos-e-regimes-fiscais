@@ -8,9 +8,9 @@ data_ato: "2003-12-29"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/552709/publicacao/34620861"
 coletado_em: "2027-01-01"
-artigos: 115
+trechos_jsonl: 124
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "8b16f42ce19997a882252a62c98594a13a3fdc42b41ec7e7bf1629d8d1c48eaa"
+sha256_conteudo: "c2130fb1509d20bc623af74767edac2fcf141a1c933e43e9a3171af79e31ef37"
 ---
 
 # Cofins não cumulativa

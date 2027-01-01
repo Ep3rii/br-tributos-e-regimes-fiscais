@@ -8,9 +8,9 @@ data_ato: "1988-12-15"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/549565/publicacao/34619857"
 coletado_em: "2027-01-01"
-artigos: 13
+trechos_jsonl: 14
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "68b30616f5b79de04022fd1a1a220eade9a29a7a2c8d380449802bc096100ff4"
+sha256_conteudo: "773a552b8dd082b7b5aa81928ef8a5adb023c250e5989e7c3182d1e3577c6a70"
 ---
 
 # Contribuição Social sobre o Lucro Líquido

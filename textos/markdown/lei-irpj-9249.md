@@ -8,9 +8,9 @@ data_ato: "1995-12-26"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551125/publicacao/34619641"
 coletado_em: "2027-01-01"
-artigos: 38
+trechos_jsonl: 40
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "f7d1b4a7d7055b5d6d42527df621bca28eec31cdc6f377bb98c960f361b63273"
+sha256_conteudo: "acb8936bc6be2c039179372ca85a144bb20abf13ef8e630e3f17d53836b56563"
 ---
 
 # Imposto de Renda da Pessoa Jurídica

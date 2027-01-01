@@ -8,9 +8,9 @@ data_ato: "1996-09-13"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/572842/publicacao/34621002"
 coletado_em: "2027-01-01"
-artigos: 40
+trechos_jsonl: 43
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "b59e9ec0d3eca7dcb711aff6e20d52abbe8f3630d669e5e65b3336e7b9412f3b"
+sha256_conteudo: "eaed49b1e71b21e5952065e4fe26551c9a6f8fdfc7c8407066dee1f672c423a7"
 ---
 
 # Lei Kandir (ICMS)

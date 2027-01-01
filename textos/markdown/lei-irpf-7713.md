@@ -8,9 +8,9 @@ data_ato: "1988-12-22"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/549589/publicacao/34619861"
 coletado_em: "2027-01-01"
-artigos: 60
+trechos_jsonl: 62
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "a3da74db9f581623ac9cd238b288b82d667723610a2662d748f06a5ee5f53c38"
+sha256_conteudo: "efb5a79989959eaeaa8035525c88c8b8c7c620966eb183477b516b30fa814451"
 ---
 
 # Imposto de Renda da Pessoa Física
