@@ -8,14 +8,14 @@ Leis, regulamentos e instruções sobre tributos federais, Simples Nacional, MEI
 |---|---|
 | [llms.txt](llms.txt) | Índice de todas as normas, por tema. Comece por aqui. |
 | `textos/markdown/` | Texto completo de cada norma, com metadados no cabeçalho |
-| `textos/jsonl/` | Um artigo, item ou súmula por linha, para busca semântica e RAG |
+| `textos/jsonl/` | Um trecho por linha (artigo, item, súmula ou anexo), para busca semântica e RAG |
 | `catalogo/` | Fichas das normas, com o link oficial |
 | [relatorio-coleta.json](relatorio-coleta.json) | Última verificação e falhas |
 
 ## Como usar com uma IA
 
 - **Uma norma inteira:** envie o arquivo de `textos/markdown/`.
-- **Busca por assunto:** indexe os arquivos de `textos/jsonl/`. Cada linha traz o texto, a hierarquia (título, capítulo, seção) e a fonte.
+- **Busca por assunto:** indexe os arquivos de `textos/jsonl/`. Cada linha traz o texto, a hierarquia, a fonte e se o dispositivo está revogado. Veja os [campos](https://github.com/Ep3rii/br-legislacao-nucleo#campos-do-jsonl).
 - **Acervo inteiro:** aponte a IA para o `llms.txt`.
 
 Confira o campo `fonte` antes de usar um trecho em documento oficial.

@@ -1,2 +1,2 @@
-# Sempre a main do núcleo, para receber as correções do conversor.
+# Segue a main do núcleo para receber as correções do conversor.
 br-legislacao-nucleo @ git+https://github.com/Ep3rii/br-legislacao-nucleo@main
