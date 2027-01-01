@@ -4,8 +4,9 @@ titulo = "Estatuto da Microempresa, Simples Nacional e MEI"
 especie = "lei_complementar"
 identificador = "Lei Complementar nº 123/2006"
 tema = "regimes"
-url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+url_oficial = "https://legis.senado.leg.br/dadosabertos/legislacao/lcp/123/2006.json"
 trecho_identificador = "123"
+formato = "dados_abertos_senado"
 
 [[norma]]
 id = "resolucao-cgsn-140"

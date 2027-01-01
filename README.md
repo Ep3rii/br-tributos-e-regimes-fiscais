@@ -40,7 +40,7 @@ Para incluir uma norma, acrescente uma ficha em `catalogo/` e envie. Os campos e
 
 ## Limites
 
-Soluções de consulta e convênios de ICMS não são copiados, pelo volume; use o Sijut e o CONFAZ. O Código Tributário Nacional está em [br-leis-federais-codigos](https://github.com/Ep3rii/br-leis-federais-codigos).
+Os regulamentos aprovados por decreto (IR, IPI, IOF, aduaneiro, previdência e processo fiscal) entram só com link: a única cópia disponível para programas é a original, sem as alterações posteriores. Soluções de consulta e convênios de ICMS não são copiados, pelo volume; use o Sijut e o CONFAZ. O Código Tributário Nacional está em [br-leis-federais-codigos](https://github.com/Ep3rii/br-leis-federais-codigos).
 
 A conversão é automática e pode conter erros. Estes textos não substituem a publicação oficial.
 

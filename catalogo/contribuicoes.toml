@@ -4,8 +4,9 @@ titulo = "PIS/Pasep não cumulativo"
 especie = "lei"
 identificador = "Lei nº 10.637/2002"
 tema = "contribuicoes"
-url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm"
+url_oficial = "https://legis.senado.leg.br/dadosabertos/legislacao/lei/10637/2002.json"
 trecho_identificador = "10.637"
+formato = "dados_abertos_senado"
 
 [[norma]]
 id = "lei-cofins-nao-cumulativa"
@@ -13,8 +14,9 @@ titulo = "Cofins não cumulativa"
 especie = "lei"
 identificador = "Lei nº 10.833/2003"
 tema = "contribuicoes"
-url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm"
+url_oficial = "https://legis.senado.leg.br/dadosabertos/legislacao/lei/10833/2003.json"
 trecho_identificador = "10.833"
+formato = "dados_abertos_senado"
 
 [[norma]]
 id = "lei-pis-cofins-cumulativos"
@@ -22,8 +24,9 @@ titulo = "PIS/Pasep e Cofins sobre o faturamento"
 especie = "lei"
 identificador = "Lei nº 9.718/1998"
 tema = "contribuicoes"
-url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9718.htm"
+url_oficial = "https://legis.senado.leg.br/dadosabertos/legislacao/lei/9718/1998.json"
 trecho_identificador = "9.718"
+formato = "dados_abertos_senado"
 
 [[norma]]
 id = "lei-custeio-previdencia"
@@ -31,8 +34,9 @@ titulo = "Lei de Custeio da Previdência Social"
 especie = "lei"
 identificador = "Lei nº 8.212/1991"
 tema = "contribuicoes"
-url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+url_oficial = "https://legis.senado.leg.br/dadosabertos/legislacao/lei/8212/1991.json"
 trecho_identificador = "8.212"
+formato = "dados_abertos_senado"
 
 [[norma]]
 id = "regulamento-previdencia-social"
@@ -42,6 +46,7 @@ identificador = "Decreto nº 3.048/1999"
 tema = "contribuicoes"
 url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
 trecho_identificador = "3.048"
+formato = "somente_link"
 
 [[norma]]
 id = "instrucao-normativa-rfb-2121"

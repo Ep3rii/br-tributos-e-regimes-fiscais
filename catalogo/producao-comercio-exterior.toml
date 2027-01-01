@@ -6,6 +6,7 @@ identificador = "Decreto nº 7.212/2010"
 tema = "producao-comercio-exterior"
 url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7212.htm"
 trecho_identificador = "7.212"
+formato = "somente_link"
 
 [[norma]]
 id = "regulamento-iof"
@@ -15,6 +16,7 @@ identificador = "Decreto nº 6.306/2007"
 tema = "producao-comercio-exterior"
 url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm"
 trecho_identificador = "6.306"
+formato = "somente_link"
 
 [[norma]]
 id = "regulamento-aduaneiro"
@@ -24,6 +26,7 @@ identificador = "Decreto nº 6.759/2009"
 tema = "producao-comercio-exterior"
 url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm"
 trecho_identificador = "6.759"
+formato = "somente_link"
 
 [[norma]]
 id = "lei-imposto-importacao"
@@ -31,5 +34,6 @@ titulo = "Imposto de Importação"
 especie = "decreto_lei"
 identificador = "Decreto-Lei nº 37/1966"
 tema = "producao-comercio-exterior"
-url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm"
+url_oficial = "https://legis.senado.leg.br/dadosabertos/legislacao/del/37/1966.json"
 trecho_identificador = "37"
+formato = "dados_abertos_senado"
