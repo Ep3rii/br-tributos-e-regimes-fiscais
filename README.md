@@ -10,6 +10,7 @@ Leis, regulamentos e instruções sobre tributos federais, Simples Nacional, MEI
 | `textos/markdown/` | Texto completo de cada norma, com metadados no cabeçalho |
 | `textos/jsonl/` | Um trecho por linha (artigo, item, súmula ou anexo), para busca semântica e RAG |
 | `catalogo/` | Fichas das normas, com o link oficial |
+| [organizacao/](organizacao/) | [Qualidade](organizacao/QUALIDADE.md) de cada texto, [pendências](organizacao/PENDENCIAS.md) e [ligações](organizacao/LIGACOES.md) entre as normas |
 | [relatorio-coleta.json](relatorio-coleta.json) | Última verificação e falhas |
 
 ## Como usar com uma IA
