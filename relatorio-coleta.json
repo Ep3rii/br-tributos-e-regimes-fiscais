@@ -1,8 +1,8 @@
 {
   "verificado_em": "2027-01-01",
   "totais": {
-    "atualizada": 18,
-    "sem_mudanca": 0,
+    "atualizada": 0,
+    "sem_mudanca": 18,
     "falhou": 0
   },
   "falhas": {}
