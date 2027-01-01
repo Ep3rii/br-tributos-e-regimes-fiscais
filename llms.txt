@@ -1,0 +1,51 @@
+# Tributos e Regimes Fiscais do Brasil
+
+> Leis, regulamentos e instruções sobre tributos federais, Simples Nacional, MEI, lucro presumido, lucro real e a reforma do consumo.
+
+## contribuicoes
+
+- [PIS/Pasep não cumulativo](textos/markdown/lei-pis-nao-cumulativo.md): Lei nº 10.637/2002
+- [Cofins não cumulativa](textos/markdown/lei-cofins-nao-cumulativa.md): Lei nº 10.833/2003
+- [PIS/Pasep e Cofins sobre o faturamento](textos/markdown/lei-pis-cofins-cumulativos.md): Lei nº 9.718/1998
+- [Lei de Custeio da Previdência Social](textos/markdown/lei-custeio-previdencia.md): Lei nº 8.212/1991
+- [Regulamento da Previdência Social](https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm): Decreto nº 3.048/1999 (só na fonte oficial)
+- [Apuração de PIS/Pasep e Cofins](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=127905): Instrução Normativa RFB nº 2.121/2022 (só na fonte oficial)
+
+## estados-municipios
+
+- [Lei Kandir (ICMS)](textos/markdown/lei-kandir-icms.md): Lei Complementar nº 87/1996
+- [Convênios de ICMS](textos/markdown/lei-convenios-icms.md): Lei Complementar nº 24/1975
+- [Imposto sobre Serviços (ISS)](textos/markdown/lei-iss.md): Lei Complementar nº 116/2003
+- [Imposto sobre a Propriedade Territorial Rural](textos/markdown/lei-itr.md): Lei nº 9.393/1996
+
+## processo
+
+- [Processo Administrativo Fiscal](https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm): Decreto nº 70.235/1972 (só na fonte oficial)
+- [Lei de Execução Fiscal](textos/markdown/lei-execucao-fiscal.md): Lei nº 6.830/1980
+
+## producao-comercio-exterior
+
+- [Regulamento do IPI](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7212.htm): Decreto nº 7.212/2010 (só na fonte oficial)
+- [Regulamento do IOF](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm): Decreto nº 6.306/2007 (só na fonte oficial)
+- [Regulamento Aduaneiro](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm): Decreto nº 6.759/2009 (só na fonte oficial)
+- [Imposto de Importação](textos/markdown/lei-imposto-importacao.md): Decreto-Lei nº 37/1966
+
+## reforma-consumo
+
+- [IBS, CBS e Imposto Seletivo](textos/markdown/lei-ibs-cbs-imposto-seletivo.md): Lei Complementar nº 214/2025
+- [Comitê Gestor do IBS e normas gerais do ITCMD](textos/markdown/lei-comite-gestor-ibs.md): Lei Complementar nº 227/2026
+
+## regimes
+
+- [Estatuto da Microempresa, Simples Nacional e MEI](textos/markdown/lei-simples-nacional-mei.md): Lei Complementar nº 123/2006
+- [Regulamento do Simples Nacional](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=92278): Resolução CGSN nº 140/2018 (só na fonte oficial)
+- [IRPJ e CSLL: lucro real, presumido e arbitrado](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=81268): Instrução Normativa RFB nº 1.700/2017 (só na fonte oficial)
+
+## renda
+
+- [Regulamento do Imposto sobre a Renda (RIR/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm): Decreto nº 9.580/2018 (só na fonte oficial)
+- [Imposto de Renda da Pessoa Física](textos/markdown/lei-irpf-7713.md): Lei nº 7.713/1988
+- [Ajuste anual do Imposto de Renda da Pessoa Física](textos/markdown/lei-irpf-9250.md): Lei nº 9.250/1995
+- [Imposto de Renda da Pessoa Jurídica](textos/markdown/lei-irpj-9249.md): Lei nº 9.249/1995
+- [Legislação tributária federal e contribuições](textos/markdown/lei-tributacao-federal-9430.md): Lei nº 9.430/1996
+- [Contribuição Social sobre o Lucro Líquido](textos/markdown/lei-csll.md): Lei nº 7.689/1988

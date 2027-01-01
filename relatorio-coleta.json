@@ -1,0 +1,13 @@
+{
+  "verificado_em": "2027-01-01",
+  "totais": {
+    "atualizada": 18,
+    "sem_mudanca": 0,
+    "falhou": 3
+  },
+  "falhas": {
+    "instrucao-normativa-rfb-2121": "instrucao-normativa-rfb-2121: texto com 0 caracteres; mínimo 500",
+    "resolucao-cgsn-140": "resolucao-cgsn-140: texto com 0 caracteres; mínimo 500",
+    "instrucao-normativa-rfb-1700": "instrucao-normativa-rfb-1700: texto com 0 caracteres; mínimo 500"
+  }
+}
