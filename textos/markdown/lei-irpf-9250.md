@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/551126/publicacao/34619642"
 coletado_em: "2027-01-01"
 artigos: 42
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "0163ab7fec5193d2560366ccb506bfe9fb70cfb4871ffbb2a31e95c772d6ac00"
+sha256_conteudo: "0d43dee3353c8384c2ca2cc6f8694835cd478d19f87a3b1491c8ed6749ba5f5b"
 ---
 
 # Ajuste anual do Imposto de Renda da Pessoa Física
@@ -353,7 +353,7 @@ O art. 2º da Lei nº 8.023, de 12 de abril de 1990, passa a vigorar com a segui
 
 ....................................................................................................................
 
-- V - a transformação de produtos decorrentes da atividade rural, sem que sejam alteradas a composição e as características do produto in natura, feita pelo próprio agricultor ou criador, com equipamentos e utensílios usualmente empregados nas atividades rurais, utilizando exclusivamente matéria-prima produzida na área rural explorada, tais como a pasteurização e o acondicionamento do leite, assim como o mel e o suco de laranja, acondicionados em embalagem de apresentação.
+V - a transformação de produtos decorrentes da atividade rural, sem que sejam alteradas a composição e as características do produto in natura, feita pelo próprio agricultor ou criador, com equipamentos e utensílios usualmente empregados nas atividades rurais, utilizando exclusivamente matéria-prima produzida na área rural explorada, tais como a pasteurização e o acondicionamento do leite, assim como o mel e o suco de laranja, acondicionados em embalagem de apresentação.
 
 Parágrafo único. O disposto neste artigo não se aplica à mera intermediação de animais e de produtos agrícolas."
 
@@ -455,7 +455,7 @@ O inciso XV do art. 6º da Lei 7.713, de 22 de dezembro de 1988, passa a vigorar
 
 .............................................................................................................
 
-- XV - os rendimentos provenientes de aposentadoria e pensão, transferência para a reserva remunerada ou reforma, pagos pela Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno, ou por entidade de previdência privada, até o valor de R$ 900,00 (novecentos reais), por mês, a partir do mês em que o contribuinte completar sessenta e cinco anos de idade, sem prejuízo da parcela isenta prevista na tabela de incidência mensal do imposto."
+XV - os rendimentos provenientes de aposentadoria e pensão, transferência para a reserva remunerada ou reforma, pagos pela Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno, ou por entidade de previdência privada, até o valor de R$ 900,00 (novecentos reais), por mês, a partir do mês em que o contribuinte completar sessenta e cinco anos de idade, sem prejuízo da parcela isenta prevista na tabela de incidência mensal do imposto."
 
 ###### Art. 29
 
@@ -481,7 +481,7 @@ O inciso VII do art. 6º da Lei 7.713, de 22 de dezembro de 1988, passa a vigora
 
 ........................................................................................................
 
-- VII - os seguros recebidos de entidades de previdência privada decorrentes de morte ou invalidez permanente do participante."
+VII - os seguros recebidos de entidades de previdência privada decorrentes de morte ou invalidez permanente do participante."
 
 ###### Art. 33
 
@@ -499,9 +499,9 @@ As alíneas "a" e "b" do § 1º do art. 6º da Lei nº 8.134, de 27 de dezembro 
 
 § 1º O disposto neste artigo não se aplica:
 
-  - a) a quotas de depreciação de instalações, máquinas e equipamentos, bem como a despesas de arrendamento;
+a) a quotas de depreciação de instalações, máquinas e equipamentos, bem como a despesas de arrendamento;
 
-  - b) a despesas de locomoção e transporte, salvo no caso de representante comercial autônomo."
+b) a despesas de locomoção e transporte, salvo no caso de representante comercial autônomo."
 
 ###### Art. 35
 

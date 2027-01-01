@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/551306/publicacao/34619666"
 coletado_em: "2027-01-01"
 artigos: 103
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "1f13b056698df1cae10d9d9ae19613669203a1ddf800205438d5ef5751c1bc95"
+sha256_conteudo: "bcf9d6054cd3427500c9a381b122d14eade588e8fe60ac24a09644ba1e08c648"
 ---
 
 # Legislação tributária federal e contribuições
@@ -499,11 +499,11 @@ O art. 35 da Lei nº 4.502, de 30 de novembro de 1964, passa a vigorar com a seg
 
 ...........................................................................................................................
 
-- II - como contribuinte substituto:
+II - como contribuinte substituto:
 
 ............................................................................................................................
 
-  - c) o industrial ou equiparado, mediante requerimento, nas operações anteriores, concomitantes ou posteriores às saídas que promover, nas hipóteses e condições estabelecidas pela Secretaria da Receita Federal.
+c) o industrial ou equiparado, mediante requerimento, nas operações anteriores, concomitantes ou posteriores às saídas que promover, nas hipóteses e condições estabelecidas pela Secretaria da Receita Federal.
 
 § 1º Nos casos das alíneas a e b do inciso II deste artigo, o pagamento do imposto não exclui a responsabilidade por infração do contribuinte originário quando este for identificado, e será considerado como efetuado fora do prazo, para todos os efeitos legais.
 
@@ -889,7 +889,7 @@ Fica incluído no art. 36 da Lei nº 8.981, de 20 de janeiro de 1995, com as alt
 
 ..............................................................................................................................
 
-- XV - que explorem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, compras de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring )."
+XV - que explorem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, compras de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring )."
 
 Atividade Florestal
 

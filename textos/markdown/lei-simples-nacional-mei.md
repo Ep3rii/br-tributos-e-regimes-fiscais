@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/572878/publicacao/34621013"
 coletado_em: "2027-01-01"
 artigos: 140
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "9a8e0ddda7b47dc23ecca753d6e3e9683082e3eaaf5ed51fb17e12fc30e52c89"
+sha256_conteudo: "e74d54126e6ee8ff40f17b6467f0adec51a50310056a51fc276cbd2c2c502095"
 ---
 
 # Estatuto da Microempresa, Simples Nacional e MEI
@@ -2153,7 +2153,9 @@ O CODEFAT poderá disponibilizar recursos financeiros por meio da criação de p
 
 Parágrafo único. Os recursos referidos no caput deste artigo deverão ser destinados exclusivamente às microempresas e empresas de pequeno porte.
 
-###### Seção IV - (VETADO na Lei Complementar nº 155, de 27/10/2016)
+###### Seção IV
+
+(VETADO na Lei Complementar nº 155, de 27/10/2016)
 
 ###### Art. 63-A
 
@@ -2291,7 +2293,9 @@ Parágrafo único. Os órgãos da administração direta e indireta e as entidad
 
 Considera-se pequeno empresário, para efeito de aplicação do disposto nos arts. 970 e 1.179 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), o empresário individual caracterizado como microempresa na forma desta Lei Complementar que aufira receita bruta anual até o limite previsto no § 1º do art. 18-A.
 
-###### Subseção II - (VETADO)
+###### Subseção II
+
+(VETADO)
 
 ###### Art. 69
 
@@ -2491,11 +2495,11 @@ A Lei nº 8.213, de 24 de julho de 1991, passa a vigorar com as seguintes altera
 
 "Art............................................................................................
 
-- I - ..............................................................................................
+I - ..............................................................................................
 
 ....................................................................................................
 
-  - c) aposentadoria por tempo de contribuição;
+c) aposentadoria por tempo de contribuição;
 
 ...................................................................................................
 
@@ -2561,9 +2565,9 @@ O § 1º do art. 3º da Lei Complementar nº 63, de 11 de janeiro de 1990, passa
 
 § 1º O valor adicionado corresponderá, para cada Município:
 
-- I - ao valor das mercadorias saídas, acrescido do valor das prestações de serviços, no seu território, deduzido o valor das mercadorias entradas, em cada ano civil;
+I - ao valor das mercadorias saídas, acrescido do valor das prestações de serviços, no seu território, deduzido o valor das mercadorias entradas, em cada ano civil;
 
-- II - nas hipóteses de tributação simplificada a que se refere o parágrafo único do art. 146 da Constituição Federal, e, em outras situações, em que se dispensem os controles de entrada, considerar-se-á como valor adicionado o percentual de 32% (trinta e dois por cento) da receita bruta.
+II - nas hipóteses de tributação simplificada a que se refere o parágrafo único do art. 146 da Constituição Federal, e, em outras situações, em que se dispensem os controles de entrada, considerar-se-á como valor adicionado o percentual de 32% (trinta e dois por cento) da receita bruta.
 
 ..............................................................................................." (NR)
 
@@ -2595,7 +2599,9 @@ Luiz Fernando Furlan
 
 Dilma Rousseff
 
-## ANEXO I - (Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+## ANEXO I
+
+(Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 (Vide Lei Complementar nº 214, de 16/1/2025)
 
@@ -2620,7 +2626,9 @@ Alíquotas e Partilha do Simples Nacional - Comércio
 | 5 a Faixa | 5,50% | 3,50% | 12,74% | 2,76% | 42,00% | 33,50% |
 | 6 a Faixa | 13,50% | 10,00% | 28,27% | 6,13% | 42,10% | - |
 
-## ANEXO II - (Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+## ANEXO II
+
+(Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 (Vide Lei Complementar nº 214, de 16/1/2025)
 
@@ -2645,7 +2653,9 @@ Alíquotas e Partilha do Simples Nacional – Indústria
 | 5 a Faixa | 5,50% | 3,50% | 11,51% | 2,49% | 37,50% | 7,50% | 32,00% |
 | 6 a Faixa | 8,50% | 7,50% | 20,96% | 4,54% | 23,50% | 35,00% | - |
 
-## ANEXO III - (Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+## ANEXO III
+
+(Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
@@ -2676,7 +2686,9 @@ Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móvei
 | --- | --- | --- | --- | --- | --- | --- |
 | 5 a Faixa, com alíquota efetiva superior a 14,92537% | (Alíquota efetiva – 5%) x 6,02% | (Alíquota efetiva – 5%) x 5,26% | (Alíquota efetiva – 5%) x 19,28% | (Alíquota efetiva – 5%) x 4,18% | (Alíquota efetiva – 5%) x 65,26% | Percentual de ISS fixo em 5% |
 
-## ANEXO IV - (Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+## ANEXO IV
+
+(Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
@@ -2707,7 +2719,9 @@ Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação 
 | --- | --- | --- | --- | --- | --- |
 | 5 a Faixa, com alíquota efetiva superior a 12,5% | Alíquota efetiva – 5%) x 31,33% | (Alíquota efetiva – 5%) x 32,00% | (Alíquota efetiva – 5%) x 30,13% | Alíquota efetiva – 5%) x 6,54% | Percentual de ISS fixo em 5% |
 
-## ANEXO V - (Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+## ANEXO V
+
+(Anexo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 (Vide Lei Complementar nº 214, de 16/1/2025)
 
@@ -2732,6 +2746,10 @@ Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação 
 | 5 a Faixa | 23,00% | 12,50% | 14,10% | 3,05% | 23,85% | 23,50% |
 | 6 a Faixa | 35,00% | 15,50% | 16,44% | 3,56% | 29,50% | - |
 
-## ANEXO VI - (Anexo acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+## ANEXO VI
 
-## ANEXO VII - (Vide Lei Complementar nº 214, de 16/1/2025)
+(Anexo acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+## ANEXO VII
+
+(Vide Lei Complementar nº 214, de 16/1/2025)

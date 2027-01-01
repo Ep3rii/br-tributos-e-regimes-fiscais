@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/551125/publicacao/34619641"
 coletado_em: "2027-01-01"
 artigos: 38
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "ce1d234cb903d741e9e6f117a45b12a8f64bfb9d4606ed6a307e44ff659cd356"
+sha256_conteudo: "f7d1b4a7d7055b5d6d42527df621bca28eec31cdc6f377bb98c960f361b63273"
 ---
 
 # Imposto de Renda da Pessoa Jurídica
@@ -59,7 +59,7 @@ O inciso IV do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, passa a vig
 
 "Art. 187. ....................................................................................... .......................................................................................................
 
-- IV - o lucro ou prejuízo operacional, as receitas e despesas não operacionais; ....................................................................................."
+IV - o lucro ou prejuízo operacional, as receitas e despesas não operacionais; ....................................................................................."
 
 ###### Art. 6º
 
@@ -197,7 +197,7 @@ O inciso III do art. 77 da Lei nº 8.981, de 20 de janeiro de 1995, passa a vigo
 
 "Art. 77. .................................................................. .................................................................................
 
-- III - nas operações de renda variável realizadas em bolsa, no mercado de balcão organizado, autorizado pelo órgão competente, ou através de fundos de investimento, para a carteira própria das entidades citadas no inciso I; ...................................................................................."
+III - nas operações de renda variável realizadas em bolsa, no mercado de balcão organizado, autorizado pelo órgão competente, ou através de fundos de investimento, para a carteira própria das entidades citadas no inciso I; ...................................................................................."
 
 ###### Art. 13
 

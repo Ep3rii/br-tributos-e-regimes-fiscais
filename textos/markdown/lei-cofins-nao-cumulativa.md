@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/552709/publicacao/34620861"
 coletado_em: "2027-01-01"
 artigos: 115
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "edac18d3b3e9fb3406019e86b26adf633d2b661e2d3d00f209e4c360605c9299"
+sha256_conteudo: "8b16f42ce19997a882252a62c98594a13a3fdc42b41ec7e7bf1629d8d1c48eaa"
 ---
 
 # Cofins não cumulativa
@@ -495,11 +495,11 @@ O art. 74 da Lei nº 9.430, de 27 de dezembro de 1996, alterado pelo art. 49 da 
 
 ........................................................................................................
 
-- III - os débitos relativos a tributos e contribuições administrados pela Secretaria da Receita Federal que já tenham sido encaminhados à Procuradoria-Geral da Fazenda Nacional para inscrição em Dívida Ativa da União;
+III - os débitos relativos a tributos e contribuições administrados pela Secretaria da Receita Federal que já tenham sido encaminhados à Procuradoria-Geral da Fazenda Nacional para inscrição em Dívida Ativa da União;
 
-- IV - os créditos relativos a tributos e contribuições administrados pela Secretaria da Receita Federal com o débito consolidado no âmbito do Programa de Recuperação Fiscal - Refis, ou do parcelamento a ele alternativo; e
+IV - os créditos relativos a tributos e contribuições administrados pela Secretaria da Receita Federal com o débito consolidado no âmbito do Programa de Recuperação Fiscal - Refis, ou do parcelamento a ele alternativo; e
 
-- V - os débitos que já tenham sido objeto de compensação não homologada pela Secretaria da Receita Federal.
+V - os débitos que já tenham sido objeto de compensação não homologada pela Secretaria da Receita Federal.
 
 .......................................................................................................
 
@@ -757,9 +757,9 @@ O art. 54 da Lei nº 10.637, de 30 de dezembro de 2002, passa a vigorar com a se
 
 § 1º Os fabricantes e os importadores do papel de que trata o caput deverão:
 
-- I - exigir do estabelecimento industrial fabricante de cigarros a comprovação, no ato da venda, de que possui o registro especial de que trata o art. 1º do Decreto-Lei nº 1.593, de 21 de dezembro de 1977, e alterações posteriores;
+I - exigir do estabelecimento industrial fabricante de cigarros a comprovação, no ato da venda, de que possui o registro especial de que trata o art. 1º do Decreto-Lei nº 1.593, de 21 de dezembro de 1977, e alterações posteriores;
 
-- II - prestar informações acerca da comercialização de papel para industrialização de cigarros, nos termos definidos pela Secretaria da Receita Federal.
+II - prestar informações acerca da comercialização de papel para industrialização de cigarros, nos termos definidos pela Secretaria da Receita Federal.
 
 § 2º O disposto no inciso I do § 1º não se aplica aos fabricantes de cigarros classificados no Ex 01 do código 2402.20.00 da TIPI." (NR)
 
@@ -769,9 +769,9 @@ O art. 1º da Lei nº 8.850, de 28 de janeiro de 1994, passa a vigorar com a seg
 
 "Art. 1º O período de apuração do Imposto sobre Produtos Industrializados - IPI, incidente nas saídas dos produtos dos estabelecimentos industriais ou equiparados a industrial, passa a ser:
 
-- I - de 1º de janeiro de 2004 a 31 de dezembro de 2004: quinzenal; e
+I - de 1º de janeiro de 2004 a 31 de dezembro de 2004: quinzenal; e
 
-- II - a partir de 1º de janeiro de 2005: mensal.
+II - a partir de 1º de janeiro de 2005: mensal.
 
 Parágrafo único. O disposto nos incisos I e II do caput não se aplica aos produtos classificados no capítulo 22, nas posições 84.29, 84.32, 84.33, 87.01 a 87.06 e 87.11 e no código 2402.20.00, da Tabela de Incidência do IPI - TIPI aprovada pelo Decreto nº 4.542, de 26 de dezembro de 2002, em relação aos quais o período de apuração é decendial." (NR)
 
@@ -781,11 +781,11 @@ O inciso I do art. 52 da Lei nº 8.383, de 30 de dezembro de 1991, passa a vigor
 
 "I - Imposto sobre Produtos Industrializados - IPI:
 
-  - a) no caso dos produtos classificados no capítulo 22 e no código 2402.20.00, da Tabela de Incidência do IPI (TIPI): até o terceiro dia útil do decêndio subseqüente ao de ocorrência dos fatos geradores;
+a) no caso dos produtos classificados no capítulo 22 e no código 2402.20.00, da Tabela de Incidência do IPI (TIPI): até o terceiro dia útil do decêndio subseqüente ao de ocorrência dos fatos geradores;
 
-  - b) no caso dos produtos classificados nas posições 84.29, 84.32, 84.33, 87.01 a 87.06 e 87.11 da TIPI: até o último dia útil do decêndio subseqüente ao de ocorrência dos fatos geradores; e
+b) no caso dos produtos classificados nas posições 84.29, 84.32, 84.33, 87.01 a 87.06 e 87.11 da TIPI: até o último dia útil do decêndio subseqüente ao de ocorrência dos fatos geradores; e
 
-  - c) no caso dos demais produtos:
+c) no caso dos demais produtos:
 
 1. em relação aos fatos geradores que ocorrerem no período de 1º de janeiro de 2004 até 31 de dezembro de 2004: até o último dia útil do decêndio subseqüente à quinzena de ocorrência dos fatos geradores; e
 
@@ -797,9 +797,9 @@ O art. 2º da Lei nº 9.493, de 10 de setembro de 1997, passa a vigorar com a se
 
 "Art. 2º As microempresas e as empresas de pequeno porte, conforme definidas no art. 2º da Lei nº 9.841, de 5 de outubro de 1999, recolherão o IPI da seguinte forma:
 
-- I - o período de apuração é mensal; e
+I - o período de apuração é mensal; e
 
-- II - o pagamento deverá ser efetuado até o último dia útil do mês subseqüente ao de ocorrência dos fatos geradores.
+II - o pagamento deverá ser efetuado até o último dia útil do mês subseqüente ao de ocorrência dos fatos geradores.
 
 Parágrafo único. O disposto no art. 1º da Lei nº 8.850, de 28 de janeiro de 1994, e no inciso I do art. 52 da Lei nº 8.383, de 30 de dezembro de 1991, não se aplica ao IPI devido pelas microempresas e empresas de pequeno porte de que trata o caput e ao incidente sobre os produtos importados." (NR)
 
@@ -1511,11 +1511,11 @@ Os arts. 1º, 17, 36, 37, 50, 104, 107 e 169 do Decreto-Lei nº 37, de 18 de nov
 
 § 4º O imposto não incide sobre mercadoria estrangeira:
 
-- I - avariada ou que se revele imprestável para os fins a que se destinava, desde que seja destruída sob controle aduaneiro, antes de despachada para consumo, sem ônus para a Fazenda Nacional;
+I - avariada ou que se revele imprestável para os fins a que se destinava, desde que seja destruída sob controle aduaneiro, antes de despachada para consumo, sem ônus para a Fazenda Nacional;
 
-- II - em trânsito aduaneiro de passagem, acidentalmente destruída; ou
+II - em trânsito aduaneiro de passagem, acidentalmente destruída; ou
 
-- III - que tenha sido objeto de pena de perdimento, exceto na hipótese em que não seja localizada, tenha sido consumida ou revendida." (NR)
+III - que tenha sido objeto de pena de perdimento, exceto na hipótese em que não seja localizada, tenha sido consumida ou revendida." (NR)
 
 "Art. 17. ...........................................................................................
 
@@ -1523,7 +1523,7 @@ Parágrafo único. .............................................................
 
 ..........................................................................................................
 
-- V - bens doados, destinados a fins culturais, científicos e assistenciais, desde que os beneficiários sejam entidades sem fins lucrativos." (NR)
+V - bens doados, destinados a fins culturais, científicos e assistenciais, desde que os beneficiários sejam entidades sem fins lucrativos." (NR)
 
 "Art. 36. A fiscalização aduaneira poderá ser ininterrupta, em horários determinados, ou eventual, nos portos, aeroportos, pontos de fronteira e recintos alfandegados.
 
@@ -1553,79 +1553,79 @@ Parágrafo único. .............................................................
 
 Parágrafo único. Aplicam-se cumulativamente:
 
-- I - no caso do inciso II do caput, a pena de perdimento da mercadoria;
+I - no caso do inciso II do caput, a pena de perdimento da mercadoria;
 
-- II - no caso do inciso III do caput, a multa de R$ 200,00 (duzentos reais) por passageiro ou tripulante conduzido pelo veículo que efetuar a operação proibida, além do perdimento da mercadoria que transportar." (NR)
+II - no caso do inciso III do caput, a multa de R$ 200,00 (duzentos reais) por passageiro ou tripulante conduzido pelo veículo que efetuar a operação proibida, além do perdimento da mercadoria que transportar." (NR)
 
 "Art. 107. Aplicam-se ainda as seguintes multas:
 
-- I - de R$ 50.000,00 (cinqüenta mil reais), por contêiner ou qualquer veículo contendo mercadoria, inclusive a granel, ingressado em local ou recinto sob controle aduaneiro, que não seja localizado;
+I - de R$ 50.000,00 (cinqüenta mil reais), por contêiner ou qualquer veículo contendo mercadoria, inclusive a granel, ingressado em local ou recinto sob controle aduaneiro, que não seja localizado;
 
-- II - de R$ 15.000,00 (quinze mil reais), por contêiner ou veículo contendo mercadoria, inclusive a granel, no regime de trânsito aduaneiro, que não seja localizado;
+II - de R$ 15.000,00 (quinze mil reais), por contêiner ou veículo contendo mercadoria, inclusive a granel, no regime de trânsito aduaneiro, que não seja localizado;
 
-- III - de R$ 10.000,00 (dez mil reais), por desacato à autoridade aduaneira;
+III - de R$ 10.000,00 (dez mil reais), por desacato à autoridade aduaneira;
 
-- IV - de R$ 5.000,00 (cinco mil reais):
+IV - de R$ 5.000,00 (cinco mil reais):
 
-  - a) por ponto percentual que ultrapasse a margem de 5% (cinco por cento), na diferença de peso apurada em relação ao manifesto de carga a granel apresentado pelo transportador marítimo, fluvial ou lacustre;
+a) por ponto percentual que ultrapasse a margem de 5% (cinco por cento), na diferença de peso apurada em relação ao manifesto de carga a granel apresentado pelo transportador marítimo, fluvial ou lacustre;
 
-  - b) por mês-calendário, a quem não apresentar à fiscalização os documentos relativos à operação que realizar ou em que intervier, bem como outros documentos exigidos pela Secretaria da Receita Federal, ou não mantiver os correspondentes arquivos em boa guarda e ordem;
+b) por mês-calendário, a quem não apresentar à fiscalização os documentos relativos à operação que realizar ou em que intervier, bem como outros documentos exigidos pela Secretaria da Receita Federal, ou não mantiver os correspondentes arquivos em boa guarda e ordem;
 
-  - c) a quem, por qualquer meio ou forma, omissiva ou comissiva, embaraçar, dificultar ou impedir ação de fiscalização aduaneira, inclusive no caso de não-apresentação de resposta, no prazo estipulado, a intimação em procedimento fiscal;
+c) a quem, por qualquer meio ou forma, omissiva ou comissiva, embaraçar, dificultar ou impedir ação de fiscalização aduaneira, inclusive no caso de não-apresentação de resposta, no prazo estipulado, a intimação em procedimento fiscal;
 
-  - d) a quem promover a saída de veículo de local ou recinto sob controle aduaneiro, sem autorização prévia da autoridade aduaneira;
+d) a quem promover a saída de veículo de local ou recinto sob controle aduaneiro, sem autorização prévia da autoridade aduaneira;
 
-  - e) por deixar de prestar informação sobre veículo ou carga nele transportada, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal, aplicada à empresa de transporte internacional, inclusive a prestadora de serviços de transporte internacional expresso porta-a-porta, ou ao agente de carga; e
+e) por deixar de prestar informação sobre veículo ou carga nele transportada, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal, aplicada à empresa de transporte internacional, inclusive a prestadora de serviços de transporte internacional expresso porta-a-porta, ou ao agente de carga; e
 
-  - f) por deixar de prestar informação sobre carga armazenada, ou sob sua responsabilidade, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal, aplicada ao depositário ou ao operador portuário;
+f) por deixar de prestar informação sobre carga armazenada, ou sob sua responsabilidade, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal, aplicada ao depositário ou ao operador portuário;
 
-- V - de R$ 3.000,00 (três mil reais), ao transportador de carga ou de passageiro, pelo descumprimento de exigência estabelecida para a circulação de veículos e mercadorias em zona de vigilância aduaneira;
+V - de R$ 3.000,00 (três mil reais), ao transportador de carga ou de passageiro, pelo descumprimento de exigência estabelecida para a circulação de veículos e mercadorias em zona de vigilância aduaneira;
 
-- VI - de R$ 2.000,00 (dois mil reais), no caso de violação de volume ou unidade de carga que contenha mercadoria sob controle aduaneiro, ou de dispositivo de segurança;
+VI - de R$ 2.000,00 (dois mil reais), no caso de violação de volume ou unidade de carga que contenha mercadoria sob controle aduaneiro, ou de dispositivo de segurança;
 
-- VII - de R$ 1.000,00 (mil reais):
+VII - de R$ 1.000,00 (mil reais):
 
-  - a) por volume depositado em local ou recinto sob controle aduaneiro, que não seja localizado;
+a) por volume depositado em local ou recinto sob controle aduaneiro, que não seja localizado;
 
-  - b) pela importação de mercadoria estrangeira atentatória à moral, aos bons costumes, à saúde ou à ordem pública, sem prejuízo da aplicação da pena prevista no inciso XIX do art. 105;
+b) pela importação de mercadoria estrangeira atentatória à moral, aos bons costumes, à saúde ou à ordem pública, sem prejuízo da aplicação da pena prevista no inciso XIX do art. 105;
 
-  - c) pela substituição do veículo transportador, em operação de trânsito aduaneiro, sem autorização prévia da autoridade aduaneira;
+c) pela substituição do veículo transportador, em operação de trânsito aduaneiro, sem autorização prévia da autoridade aduaneira;
 
-  - d) por dia, pelo descumprimento de condição estabelecida pela administração aduaneira para a prestação de serviços relacionados com o despacho aduaneiro;
+d) por dia, pelo descumprimento de condição estabelecida pela administração aduaneira para a prestação de serviços relacionados com o despacho aduaneiro;
 
-  - e) por dia, pelo descumprimento de requisito, condição ou norma operacional para habilitar-se ou utilizar regime aduaneiro especial ou aplicado em áreas especiais, ou para habilitar-se ou manter recintos nos quais tais regimes sejam aplicados;
+e) por dia, pelo descumprimento de requisito, condição ou norma operacional para habilitar-se ou utilizar regime aduaneiro especial ou aplicado em áreas especiais, ou para habilitar-se ou manter recintos nos quais tais regimes sejam aplicados;
 
-  - f) por dia, pelo descumprimento de requisito, condição ou norma operacional para executar atividades de movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos; e
+f) por dia, pelo descumprimento de requisito, condição ou norma operacional para executar atividades de movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos; e
 
-  - g) por dia, pelo descumprimento de condição estabelecida para utilização de procedimento aduaneiro simplificado;
+g) por dia, pelo descumprimento de condição estabelecida para utilização de procedimento aduaneiro simplificado;
 
-- VIII - de R$ 500,00 (quinhentos reais):
+VIII - de R$ 500,00 (quinhentos reais):
 
-  - a) por ingresso de pessoa em local ou recinto sob controle aduaneiro sem a regular autorização, aplicada ao administrador do local ou recinto;
+a) por ingresso de pessoa em local ou recinto sob controle aduaneiro sem a regular autorização, aplicada ao administrador do local ou recinto;
 
-  - b) por tonelada de carga a granel depositada em local ou recinto sob controle aduaneiro, que não seja localizada;
+b) por tonelada de carga a granel depositada em local ou recinto sob controle aduaneiro, que não seja localizada;
 
-  - c) por dia de atraso ou fração, no caso de veículo que, em operação de trânsito aduaneiro, chegar ao destino fora do prazo estabelecido, sem motivo justificado;
+c) por dia de atraso ou fração, no caso de veículo que, em operação de trânsito aduaneiro, chegar ao destino fora do prazo estabelecido, sem motivo justificado;
 
-  - d) por erro ou omissão de informação em declaração relativa ao controle de papel imune; e
+d) por erro ou omissão de informação em declaração relativa ao controle de papel imune; e
 
-  - e) pela não-apresentação do romaneio de carga (packing-list) nos documentos de instrução da declaração aduaneira;
+e) pela não-apresentação do romaneio de carga (packing-list) nos documentos de instrução da declaração aduaneira;
 
-- IX - de R$ 300,00 (trezentos reais), por volume de mercadoria, em regime de trânsito aduaneiro, que não seja localizado no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
+IX - de R$ 300,00 (trezentos reais), por volume de mercadoria, em regime de trânsito aduaneiro, que não seja localizado no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
 
-- X - de R$ 200,00 (duzentos reais):
+X - de R$ 200,00 (duzentos reais):
 
-  - a) por tonelada de carga a granel em regime de trânsito aduaneiro que não seja localizada no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
+a) por tonelada de carga a granel em regime de trânsito aduaneiro que não seja localizada no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
 
-  - b) para a pessoa que ingressar em local ou recinto sob controle aduaneiro sem a regular autorização; e
+b) para a pessoa que ingressar em local ou recinto sob controle aduaneiro sem a regular autorização; e
 
-  - c) pela apresentação de fatura comercial em desacordo com uma ou mais de uma das indicações estabelecidas no regulamento; e
+c) pela apresentação de fatura comercial em desacordo com uma ou mais de uma das indicações estabelecidas no regulamento; e
 
-- XI - de R$ 100,00 (cem reais):
+XI - de R$ 100,00 (cem reais):
 
-  - a) por volume de carga não manifestada pelo transportador, sem prejuízo da aplicação da pena prevista no inciso IV do art. 105; e
+a) por volume de carga não manifestada pelo transportador, sem prejuízo da aplicação da pena prevista no inciso IV do art. 105; e
 
-  - b) por ponto percentual que ultrapasse a margem de 5% (cinco por cento), na diferença de peso apurada em relação ao manifesto de carga a granel apresentado pelo transportador rodoviário ou ferroviário.
+b) por ponto percentual que ultrapasse a margem de 5% (cinco por cento), na diferença de peso apurada em relação ao manifesto de carga a granel apresentado pelo transportador rodoviário ou ferroviário.
 
 § 1º O recolhimento das multas previstas nas alíneas e, f e g do inciso VII não garante o direito a regular operação do regime ou do recinto, nem a execução da atividade, do serviço ou do procedimento concedidos a título precário.
 
@@ -1637,9 +1637,9 @@ Parágrafo único. Aplicam-se cumulativamente:
 
 § 2º ...................................................................................................
 
-- I - inferiores a R$ 500,00 (quinhentos reais);
+I - inferiores a R$ 500,00 (quinhentos reais);
 
-- II - superiores a R$ 5.000,00 (cinco mil reais) nas hipóteses previstas nas alíneas a, b e c, item 2, do inciso III do caput deste artigo." (NR)
+II - superiores a R$ 5.000,00 (cinco mil reais) nas hipóteses previstas nas alíneas a, b e c, item 2, do inciso III do caput deste artigo." (NR)
 
 ###### Art. 78
 
@@ -1661,13 +1661,13 @@ Os arts. 7º e 8º da Lei nº 9.019, de 30 de março de 1995, passam a vigorar c
 
 § 3º A falta de recolhimento de direitos antidumping ou de direitos compensatórios na data prevista no § 2º acarretará, sobre o valor não recolhido:
 
-- I - no caso de pagamento espontâneo, após o desembaraço aduaneiro:
+I - no caso de pagamento espontâneo, após o desembaraço aduaneiro:
 
-  - a) a incidência de multa de mora, calculada à taxa de 0,33% (trinta e três centésimos por cento), por dia de atraso, a partir do 1º (primeiro) dia subseqüente ao do registro da declaração de importação até o dia em que ocorrer o seu pagamento, limitada a 20% (vinte por cento); e
+a) a incidência de multa de mora, calculada à taxa de 0,33% (trinta e três centésimos por cento), por dia de atraso, a partir do 1º (primeiro) dia subseqüente ao do registro da declaração de importação até o dia em que ocorrer o seu pagamento, limitada a 20% (vinte por cento); e
 
-  - b) a incidência de juros de mora calculados à taxa referencial do Sistema Especial de Liquidação e Custódia - SELIC, para títulos federais, acumulada mensalmente, a partir do 1º (primeiro) dia do mês subseqüente ao do registro da declaração de importação até o último dia do mês anterior ao do pagamento e de 1% (um por cento) no mês do pagamento; e
+b) a incidência de juros de mora calculados à taxa referencial do Sistema Especial de Liquidação e Custódia - SELIC, para títulos federais, acumulada mensalmente, a partir do 1º (primeiro) dia do mês subseqüente ao do registro da declaração de importação até o último dia do mês anterior ao do pagamento e de 1% (um por cento) no mês do pagamento; e
 
-- II - no caso de exigência de ofício, de multa de 75% (setenta e cinco por cento) e dos juros de mora previstos na alínea b do inciso I deste parágrafo.
+II - no caso de exigência de ofício, de multa de 75% (setenta e cinco por cento) e dos juros de mora previstos na alínea b do inciso I deste parágrafo.
 
 § 4º A multa de que trata o inciso II do § 3º será exigida isoladamente quando os direitos antidumping ou os direitos compensatórios houverem sido pagos após o registro da declaração de importação, mas sem os acréscimos moratórios.
 
@@ -1823,4 +1823,6 @@ LUIZ INÁCIO LULA DA SILVA
 
 Antonio Palocci Filho
 
-## ANEXO ÚNICO - (Revogado pela Lei nº 10.925, de 23/7/2004)
+## ANEXO ÚNICO
+
+(Revogado pela Lei nº 10.925, de 23/7/2004)

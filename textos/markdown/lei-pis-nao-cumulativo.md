@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/552513/publicacao/34620839"
 coletado_em: "2027-01-01"
 artigos: 69
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "7b7d727dc4d9f365026176c2b954f0ace0136d2a29b5abf4baa5709de35c3780"
+sha256_conteudo: "113813b41f9ab881b98819cab5a7f315d41f20e5c5317b5b11284b1a198dc84a"
 ---
 
 # PIS/Pasep não cumulativo
@@ -651,7 +651,7 @@ O art. 13, caput, e o art. 14, I, da Lei nº 9.718, de 27 de novembro de 1998, p
 
 "Art. 14. .....................................................................................
 
-- I - cuja receita total, no ano-calendário anterior seja superior ao limite de R$ 48.000.000,00 (quarenta e oito milhões de reais), ou proporcional ao número de meses do período, quando inferior a 12 (doze) meses;
+I - cuja receita total, no ano-calendário anterior seja superior ao limite de R$ 48.000.000,00 (quarenta e oito milhões de reais), ou proporcional ao número de meses do período, quando inferior a 12 (doze) meses;
 
 ..........................................................................................." (NR)
 
@@ -705,9 +705,9 @@ O art. 74 da Lei nº 9.430, de 27 de dezembro de 1996, passa a vigorar com a seg
 
 § 3º Além das hipóteses previstas nas leis específicas de cada tributo ou contribuição, não poderão ser objeto de compensação:
 
-- I - o saldo a restituir apurado na Declaração de Ajuste Anual do Imposto de Renda da Pessoa Física;
+I - o saldo a restituir apurado na Declaração de Ajuste Anual do Imposto de Renda da Pessoa Física;
 
-- II - os débitos relativos a tributos e contribuições devidos no registro da Declaração de Importação.
+II - os débitos relativos a tributos e contribuições devidos no registro da Declaração de Importação.
 
 § 4º Os pedidos de compensação pendentes de apreciação pela autoridade administrativa serão considerados declaração de compensação, desde o seu protocolo, para os efeitos previstos neste artigo.
 
@@ -735,23 +735,23 @@ O art. 33 do Decreto-Lei nº 1.593, de 21 de dezembro de 1977, passa a vigorar c
 
 "Art. 33. Aplicam-se as seguintes penalidades, em relação ao selo de controle de que trata o art. 46 da Lei nº 4.502, de 30 de novembro de 1964, na ocorrência das seguintes infrações:
 
-- I - venda ou exposição à venda de produto sem o selo ou com emprego de selo já utilizado: multa igual ao valor comercial do produto, não inferior a R$ 1.000,00 (mil reais);
+I - venda ou exposição à venda de produto sem o selo ou com emprego de selo já utilizado: multa igual ao valor comercial do produto, não inferior a R$ 1.000,00 (mil reais);
 
-- II - emprego ou posse de selo legítimo não adquirido pelo próprio estabelecimento diretamente da repartição fornecedora: multa de R$ 1,00 (um real) por unidade, não inferior a R$ 1.000,00 (mil reais);
+II - emprego ou posse de selo legítimo não adquirido pelo próprio estabelecimento diretamente da repartição fornecedora: multa de R$ 1,00 (um real) por unidade, não inferior a R$ 1.000,00 (mil reais);
 
-- III - emprego de selo destinado a produto nacional, quando se tratar de produto estrangeiro, e vice-versa; emprego de selo destinado a produto diverso; emprego de selo não utilizado ou marcado como previsto em ato da Secretaria da Receita Federal; emprego de selo que não estiver em circulação: consideram-se os produtos como não selados, equiparando-se a infração à falta de pagamento do Imposto sobre Produtos Industrializados, que será exigível, além da multa igual a 75% (setenta e cinco por cento) do valor do imposto exigido;
+III - emprego de selo destinado a produto nacional, quando se tratar de produto estrangeiro, e vice-versa; emprego de selo destinado a produto diverso; emprego de selo não utilizado ou marcado como previsto em ato da Secretaria da Receita Federal; emprego de selo que não estiver em circulação: consideram-se os produtos como não selados, equiparando-se a infração à falta de pagamento do Imposto sobre Produtos Industrializados, que será exigível, além da multa igual a 75% (setenta e cinco por cento) do valor do imposto exigido;
 
-- IV - fabricação, venda, compra, cessão, utilização ou posse, soltos ou aplicados, de selos de controle falsos: independentemente de sanção penal cabível, multa de R$ 5,00 (cinco reais) por unidade, não inferior a R$ 5.000,00 (cinco mil reais), além da apreensão dos selos não utilizados e da aplicação da pena de perdimento dos produtos em que tenham sido utilizados os selos;
+IV - fabricação, venda, compra, cessão, utilização ou posse, soltos ou aplicados, de selos de controle falsos: independentemente de sanção penal cabível, multa de R$ 5,00 (cinco reais) por unidade, não inferior a R$ 5.000,00 (cinco mil reais), além da apreensão dos selos não utilizados e da aplicação da pena de perdimento dos produtos em que tenham sido utilizados os selos;
 
-- V - transporte de produto sem o selo ou com emprego de selo já utilizado: multa igual a 50% (cinqüenta por cento) do valor comercial do produto, não inferior a R$ 1.000,00 (mil reais).
+V - transporte de produto sem o selo ou com emprego de selo já utilizado: multa igual a 50% (cinqüenta por cento) do valor comercial do produto, não inferior a R$ 1.000,00 (mil reais).
 
 § 1º Aplicar-se-á a mesma pena cominada no inciso II àqueles que fornecerem a outro estabelecimento, da mesma pessoa jurídica ou de terceiros, selos de controle legítimos adquiridos diretamente da repartição fornecedora.
 
 § 2º Aplicar-se-á ainda a pena de perdimento aos produtos do código 24.02.20.00 da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi):
 
-- I - na hipótese de que tratam os incisos I e V do caput ;
+I - na hipótese de que tratam os incisos I e V do caput ;
 
-- II - encontrados no estabelecimento industrial, acondicionados em embalagem destinada a comercialização, sem o selo de controle.
+II - encontrados no estabelecimento industrial, acondicionados em embalagem destinada a comercialização, sem o selo de controle.
 
 § 3º Para fins de aplicação das penalidades previstas neste artigo, havendo a constatação de produtos com selos de controle em desacordo com as normas estabelecidas pela Secretaria da Receita Federal, considerar-se-á irregular a totalidade do lote identificado onde os mesmos foram encontrados." (NR)
 
@@ -805,7 +805,7 @@ O art. 23 do Decreto-Lei nº 1.455, de 7 de abril de 1976, passa a vigorar com a
 
 .........................................................................................................................................
 
-- V - estrangeiras ou nacionais, na importação ou na exportação, na hipótese de ocultação do sujeito passivo, do real vendedor, comprador ou de responsável pela operação, mediante fraude ou simulação, inclusive a interposição fraudulenta de terceiros.
+V - estrangeiras ou nacionais, na importação ou na exportação, na hipótese de ocultação do sujeito passivo, do real vendedor, comprador ou de responsável pela operação, mediante fraude ou simulação, inclusive a interposição fraudulenta de terceiros.
 
 § 1º O dano ao erário decorrente das infrações previstas no caput deste artigo será punido com a pena de perdimento das mercadorias.
 
@@ -825,9 +825,9 @@ O art. 81 da Lei nº 9.430, de 27 de dezembro de 1996, passa a vigorar com as se
 
 § 2º Para fins do disposto no § 1º, a comprovação da origem de recursos provenientes do exterior dar-se-á mediante, cumulativamente:
 
-- I - prova do regular fechamento da operação de câmbio, inclusive com a identificação da instituição financeira no exterior encarregada da remessa dos recursos para o País;
+I - prova do regular fechamento da operação de câmbio, inclusive com a identificação da instituição financeira no exterior encarregada da remessa dos recursos para o País;
 
-- II - identificação do remetente dos recursos, assim entendido como a pessoa física ou jurídica titular dos recursos remetidos.
+II - identificação do remetente dos recursos, assim entendido como a pessoa física ou jurídica titular dos recursos remetidos.
 
 § 3º No caso de o remetente referido no inciso II do § 2º ser pessoa jurídica deverão ser também identificados os integrantes de seus quadros societário e gerencial.
 

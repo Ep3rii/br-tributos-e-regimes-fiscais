@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/551594/publicacao/34619738"
 coletado_em: "2027-01-01"
 artigos: 20
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "12c6d5553d7c776c3b4d3a634857486851e616adfef3f9f026fc7bce1d316531"
+sha256_conteudo: "23357d8a9b28cfb7ec0ac0df7aca039a9be35c25406261304d46283e7889fc89"
 ---
 
 # PIS/Pasep e Cofins sobre o faturamento
@@ -271,7 +271,7 @@ Os dispositivos abaixo enumerados da Lei nº 9.532, de 10 de dezembro de 1997, p
 
 ............................................................................................................................
 
-- III - poderá amortizar o valor do ágio cujo fundamento seja o de que trata a alínea b do § 2º do art. 20 do Decreto-lei nº 1.598, de 1977, nos balanços correspondentes à apuração de lucro real, levantados posteriormente à incorporação, fusão ou cisão, à razão de um sessenta avos, no máximo, para cada mês do período de apuração;
+III - poderá amortizar o valor do ágio cujo fundamento seja o de que trata a alínea b do § 2º do art. 20 do Decreto-lei nº 1.598, de 1977, nos balanços correspondentes à apuração de lucro real, levantados posteriormente à incorporação, fusão ou cisão, à razão de um sessenta avos, no máximo, para cada mês do período de apuração;
 
 .................................................................................................................. "
 
