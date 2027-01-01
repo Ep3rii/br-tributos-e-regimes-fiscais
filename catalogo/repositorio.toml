@@ -1,3 +1,12 @@
 titulo = "Tributos e Regimes Fiscais do Brasil"
 resumo = "Leis, regulamentos e instruções sobre tributos federais, Simples Nacional, MEI, lucro presumido, lucro real e a reforma do consumo."
 organizar = true
+
+[nomes]
+contribuicoes = "Contribuições"
+estados-municipios = "Estados e municípios"
+processo = "Processo"
+producao-comercio-exterior = "Produção e com. exterior"
+reforma-consumo = "Reforma do consumo"
+regimes = "Regimes"
+renda = "Renda"
