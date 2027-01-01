@@ -1,0 +1,26 @@
+[[norma]]
+id = "lei-simples-nacional-mei"
+titulo = "Estatuto da Microempresa, Simples Nacional e MEI"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 123/2006"
+tema = "regimes"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+trecho_identificador = "123"
+
+[[norma]]
+id = "resolucao-cgsn-140"
+titulo = "Regulamento do Simples Nacional"
+especie = "resolucao"
+identificador = "Resolução CGSN nº 140/2018"
+tema = "regimes"
+url_oficial = "http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=92278"
+trecho_identificador = "140"
+
+[[norma]]
+id = "instrucao-normativa-rfb-1700"
+titulo = "IRPJ e CSLL: lucro real, presumido e arbitrado"
+especie = "instrucao_normativa"
+identificador = "Instrução Normativa RFB nº 1.700/2017"
+tema = "regimes"
+url_oficial = "http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=81268"
+trecho_identificador = "1700"

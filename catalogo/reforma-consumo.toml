@@ -1,0 +1,17 @@
+[[norma]]
+id = "lei-ibs-cbs-imposto-seletivo"
+titulo = "IBS, CBS e Imposto Seletivo"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 214/2025"
+tema = "reforma-consumo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+trecho_identificador = "214"
+
+[[norma]]
+id = "lei-comite-gestor-ibs"
+titulo = "Comitê Gestor do IBS e normas gerais do ITCMD"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 227/2026"
+tema = "reforma-consumo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+trecho_identificador = "227"

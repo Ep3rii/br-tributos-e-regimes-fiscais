@@ -1,0 +1,17 @@
+name: Atualizar textos
+
+on:
+  push:
+    branches: [main]
+    paths: ["catalogo/**", "requirements.txt", ".github/workflows/**"]
+  pull_request:
+  schedule:
+    - cron: "41 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    uses: Ep3rii/br-legislacao-nucleo/.github/workflows/atualizar-textos.yml@main

@@ -1,0 +1,35 @@
+[[norma]]
+id = "lei-kandir-icms"
+titulo = "Lei Kandir (ICMS)"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 87/1996"
+tema = "estados-municipios"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm"
+trecho_identificador = "87"
+
+[[norma]]
+id = "lei-convenios-icms"
+titulo = "Convênios de ICMS"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 24/1975"
+tema = "estados-municipios"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp24.htm"
+trecho_identificador = "24"
+
+[[norma]]
+id = "lei-iss"
+titulo = "Imposto sobre Serviços (ISS)"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 116/2003"
+tema = "estados-municipios"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+trecho_identificador = "116"
+
+[[norma]]
+id = "lei-itr"
+titulo = "Imposto sobre a Propriedade Territorial Rural"
+especie = "lei"
+identificador = "Lei nº 9.393/1996"
+tema = "estados-municipios"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9393.htm"
+trecho_identificador = "9.393"

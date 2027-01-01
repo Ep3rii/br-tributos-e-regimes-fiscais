@@ -1,0 +1,17 @@
+[[norma]]
+id = "processo-administrativo-fiscal"
+titulo = "Processo Administrativo Fiscal"
+especie = "decreto"
+identificador = "Decreto nº 70.235/1972"
+tema = "processo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm"
+trecho_identificador = "70.235"
+
+[[norma]]
+id = "lei-execucao-fiscal"
+titulo = "Lei de Execução Fiscal"
+especie = "lei"
+identificador = "Lei nº 6.830/1980"
+tema = "processo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm"
+trecho_identificador = "6.830"

@@ -1,0 +1,35 @@
+[[norma]]
+id = "regulamento-ipi"
+titulo = "Regulamento do IPI"
+especie = "decreto"
+identificador = "Decreto nº 7.212/2010"
+tema = "producao-comercio-exterior"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7212.htm"
+trecho_identificador = "7.212"
+
+[[norma]]
+id = "regulamento-iof"
+titulo = "Regulamento do IOF"
+especie = "decreto"
+identificador = "Decreto nº 6.306/2007"
+tema = "producao-comercio-exterior"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm"
+trecho_identificador = "6.306"
+
+[[norma]]
+id = "regulamento-aduaneiro"
+titulo = "Regulamento Aduaneiro"
+especie = "decreto"
+identificador = "Decreto nº 6.759/2009"
+tema = "producao-comercio-exterior"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm"
+trecho_identificador = "6.759"
+
+[[norma]]
+id = "lei-imposto-importacao"
+titulo = "Imposto de Importação"
+especie = "decreto_lei"
+identificador = "Decreto-Lei nº 37/1966"
+tema = "producao-comercio-exterior"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm"
+trecho_identificador = "37"

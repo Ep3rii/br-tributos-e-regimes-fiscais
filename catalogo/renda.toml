@@ -1,0 +1,53 @@
+[[norma]]
+id = "regulamento-imposto-renda"
+titulo = "Regulamento do Imposto sobre a Renda (RIR/2018)"
+especie = "decreto"
+identificador = "Decreto nº 9.580/2018"
+tema = "renda"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm"
+trecho_identificador = "9.580"
+
+[[norma]]
+id = "lei-irpf-7713"
+titulo = "Imposto de Renda da Pessoa Física"
+especie = "lei"
+identificador = "Lei nº 7.713/1988"
+tema = "renda"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l7713.htm"
+trecho_identificador = "7.713"
+
+[[norma]]
+id = "lei-irpf-9250"
+titulo = "Ajuste anual do Imposto de Renda da Pessoa Física"
+especie = "lei"
+identificador = "Lei nº 9.250/1995"
+tema = "renda"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm"
+trecho_identificador = "9.250"
+
+[[norma]]
+id = "lei-irpj-9249"
+titulo = "Imposto de Renda da Pessoa Jurídica"
+especie = "lei"
+identificador = "Lei nº 9.249/1995"
+tema = "renda"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm"
+trecho_identificador = "9.249"
+
+[[norma]]
+id = "lei-tributacao-federal-9430"
+titulo = "Legislação tributária federal e contribuições"
+especie = "lei"
+identificador = "Lei nº 9.430/1996"
+tema = "renda"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"
+trecho_identificador = "9.430"
+
+[[norma]]
+id = "lei-csll"
+titulo = "Contribuição Social sobre o Lucro Líquido"
+especie = "lei"
+identificador = "Lei nº 7.689/1988"
+tema = "renda"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l7689.htm"
+trecho_identificador = "7.689"

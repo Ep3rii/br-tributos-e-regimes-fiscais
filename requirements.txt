@@ -1,0 +1,1 @@
+br-legislacao-nucleo @ git+https://github.com/Ep3rii/br-legislacao-nucleo@main

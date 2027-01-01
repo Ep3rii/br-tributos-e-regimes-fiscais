@@ -1,0 +1,53 @@
+[[norma]]
+id = "lei-pis-nao-cumulativo"
+titulo = "PIS/Pasep não cumulativo"
+especie = "lei"
+identificador = "Lei nº 10.637/2002"
+tema = "contribuicoes"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm"
+trecho_identificador = "10.637"
+
+[[norma]]
+id = "lei-cofins-nao-cumulativa"
+titulo = "Cofins não cumulativa"
+especie = "lei"
+identificador = "Lei nº 10.833/2003"
+tema = "contribuicoes"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm"
+trecho_identificador = "10.833"
+
+[[norma]]
+id = "lei-pis-cofins-cumulativos"
+titulo = "PIS/Pasep e Cofins sobre o faturamento"
+especie = "lei"
+identificador = "Lei nº 9.718/1998"
+tema = "contribuicoes"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9718.htm"
+trecho_identificador = "9.718"
+
+[[norma]]
+id = "lei-custeio-previdencia"
+titulo = "Lei de Custeio da Previdência Social"
+especie = "lei"
+identificador = "Lei nº 8.212/1991"
+tema = "contribuicoes"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+trecho_identificador = "8.212"
+
+[[norma]]
+id = "regulamento-previdencia-social"
+titulo = "Regulamento da Previdência Social"
+especie = "decreto"
+identificador = "Decreto nº 3.048/1999"
+tema = "contribuicoes"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+trecho_identificador = "3.048"
+
+[[norma]]
+id = "instrucao-normativa-rfb-2121"
+titulo = "Apuração de PIS/Pasep e Cofins"
+especie = "instrucao_normativa"
+identificador = "Instrução Normativa RFB nº 2.121/2022"
+tema = "contribuicoes"
+url_oficial = "http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=127905"
+trecho_identificador = "2121"
